@@ -1,0 +1,65 @@
+[
+    {
+        "titolo": "A Night at the Opera",
+        "artista": "Queen",
+        "cover": ".\/images\/1.jpg",
+        "anno": 1975,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "New Jersey",
+        "artista": "Bon Jovi",
+        "cover": " .\/images\/2.jpg",
+        "anno": 1988,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "Back in Black",
+        "artista": "AC\/DC",
+        "cover": ".\/images\/3.png",
+        "anno": 1980,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "The Dark Side of the Moon",
+        "artista": "Pink Floyd",
+        "cover": ".\/images\/4.jpg",
+        "anno": 1973,
+        "genere": "Progressive Rock"
+    },
+    {
+        "titolo": "Rumours",
+        "artista": "Fleetwood Mac",
+        "cover": ".\/images\/5.jpg",
+        "anno": 1977,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "21",
+        "artista": "Adele",
+        "cover": ".\/images\/6.jpg",
+        "anno": 2011,
+        "genere": "Pop"
+    },
+    {
+        "titolo": "Chasing Pavements ",
+        "artista": "",
+        "cover": "https:\/\/via.placeholder.com\/150",
+        "anno": 0,
+        "genere": ""
+    },
+    {
+        "titolo": "Purple rain",
+        "artista": "Prince",
+        "cover": ".\/images\/vinile.jpg",
+        "anno": 0,
+        "genere": ""
+    },
+    {
+        "titolo": "Purple rain",
+        "artista": "Prince",
+        "cover": ".\/images\/vinile.jpg",
+        "anno": 6,
+        "genere": ""
+    }
+]
