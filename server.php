@@ -31,9 +31,5 @@ if (isset($_POST["titolo"])) {
         //torno automaticamente alla pagina principale per vedere il risultato
         header("Location: ./index.php");
         exit;
-    } else {
-        //altrimenti se i campi sono vuoti 
-        header("Location: ./index.php?error=campi_vuoti");
-        exit;
     }
 }

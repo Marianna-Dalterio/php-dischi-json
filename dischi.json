@@ -61,5 +61,12 @@
         "cover": ".\/images\/vinile.jpg",
         "anno": 6,
         "genere": ""
+    },
+    {
+        "titolo": "Mon Amour",
+        "artista": "Giggi88",
+        "cover": ".\/images\/vinile.jpg",
+        "anno": 0,
+        "genere": ""
     }
 ]
